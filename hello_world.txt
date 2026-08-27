@@ -1,0 +1,2 @@
+Paracticing the git cammand in terminal while using Linux 
+All Learning from The Odin project
